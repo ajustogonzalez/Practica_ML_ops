@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/364992106481066433/4b1eda4d0df74502afba6d1b2c2f45c0/artifacts
+end_time: 1784140455478
+entry_point_name: ''
+experiment_id: '364992106481066433'
+lifecycle_stage: active
+run_id: 4b1eda4d0df74502afba6d1b2c2f45c0
+run_name: clean-pug-296
+run_uuid: 4b1eda4d0df74502afba6d1b2c2f45c0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784140448226
+status: 3
+tags: []
+user_id: root

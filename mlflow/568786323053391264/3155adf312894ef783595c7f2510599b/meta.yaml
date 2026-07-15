@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/568786323053391264/3155adf312894ef783595c7f2510599b/artifacts
+end_time: 1784139490352
+entry_point_name: ''
+experiment_id: '568786323053391264'
+lifecycle_stage: active
+run_id: 3155adf312894ef783595c7f2510599b
+run_name: enchanting-smelt-935
+run_uuid: 3155adf312894ef783595c7f2510599b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784139479207
+status: 3
+tags: []
+user_id: root
